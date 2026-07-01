@@ -1,0 +1,268 @@
+canonical_identifier: bkk:krp/KR6p0023/X/v1
+canonical_location: https://kanripo.org/bkk/KR6p0023/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿彌陀經疏鈔擷
+  identifiers:
+    krp: KR6p0023
+    cbeta: X22n0428
+    cbeta_old_id: X22n0428
+    authorityid: CA0000025
+    json_key: X0428
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X22/X22n0428.xml
+    old_id: X22n0428
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0023_000-X.yaml, hash: 'sha256:46c24a72eaf85710867f4271ab86c6d41d57247167a56191675a23d114cbd909'}
+  - {seq: 1, filename: KR6p0023_001-X.yaml, hash: 'sha256:8317ca903b96c8d284aecd98d52a678da2db4f105d8c76935e03de3675838b0e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0023_000-X.markers.yaml, hash: 'sha256:10a37ea9e830f98f08583bd95f430cc9cd9414ab8c297eb11a3a6c7c875d97f7'}
+  - {seq: 1, role: markers, filename: assets/KR6p0023_001-X.markers.yaml, hash: 'sha256:91c576112c7bb2db17948beb25b650e805f85f89fff14cc637f4c8d087d780d3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0023_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 428-A 佛說阿彌陀經疏鈔擷敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0023_X_000-mulu-2
+    span:
+    - front
+    - 373
+    - 373
+  label: 例言
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0023_X_000-mulu-3
+    span:
+    - front
+    - 765
+    - 765
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 15236
+  label: 佛說阿彌陀經疏鈔擷
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-1
+    span:
+    - body
+    - 16
+    - 16
+  label: 經題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-2
+    span:
+    - body
+    - 77
+    - 77
+  label: 法會眾證分第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-3
+    span:
+    - body
+    - 1537
+    - 1537
+  label: 佛土依正分第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-4
+    span:
+    - body
+    - 2192
+    - 2192
+  label: 寶樹池蓮分第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-5
+    span:
+    - body
+    - 3575
+    - 3575
+  label: 天人供養分第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-6
+    span:
+    - body
+    - 4378
+    - 4378
+  label: 禽樹演法分第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-7
+    span:
+    - body
+    - 5275
+    - 5275
+  label: 佛德無量分第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-8
+    span:
+    - body
+    - 6475
+    - 6475
+  label: 往生發願分第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-9
+    span:
+    - body
+    - 7172
+    - 7172
+  label: 脩持正行分第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-10
+    span:
+    - body
+    - 8877
+    - 8877
+  label: 同讚勸信分第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-11
+    span:
+    - body
+    - 10374
+    - 10374
+  label: 聞法信願分第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-12
+    span:
+    - body
+    - 11072
+    - 11072
+  label: 互讚感發分第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-13
+    span:
+    - body
+    - 12235
+    - 12235
+  label: 流通普度分第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-14
+    span:
+    - body
+    - 12548
+    - 12548
+  label: 彌陀經應驗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-15
+    span:
+    - body
+    - 12554
+    - 12554
+  label: 誦經應驗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-16
+    span:
+    - body
+    - 13092
+    - 13092
+  label: 持名應驗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-17
+    span:
+    - body
+    - 13789
+    - 13789
+  label: No. 428-B 玉峯大師要語附
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-18
+    span:
+    - body
+    - 13796
+    - 13796
+  label: 刺血寫經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-19
+    span:
+    - body
+    - 14547
+    - 14547
+  label: 有佛土頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0023_X_001-mulu-20
+    span:
+    - body
+    - 14655
+    - 14655
+  label: 稱名自慰
+  type: mulu
+  level: 1
+hash: sha256:a2737f59fbd05f6209b3adc57a7abea8b0b8eba79bcda7f9d43a3ef6f089e02d
