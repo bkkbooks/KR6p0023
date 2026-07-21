@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0023_000.yaml, hash: 'sha256:faf66ba013c3ca11bd0b74f2e1f45435a6941f94b6e29baf75167d851d92a781'}
+  - {seq: 0, filename: KR6p0023_000.yaml, hash: 'sha256:8274aa329bd9aca1c9b82e99d9ded9e7171616158bad1608d789861650d39c1d'}
   - {seq: 1, filename: KR6p0023_001.yaml, hash: 'sha256:040e9244d8ad4bed7e7c9cf4eef748084c3311c628c60142a8284766c29652b0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0023_000.markers.yaml, hash: 'sha256:4759d5df0a389019d74f6abf1fcd9902c11fcfe5fd1b44b56f65ff8a6bf6d53e'}
+  - {seq: 0, role: markers, filename: assets/KR6p0023_000.markers.yaml, hash: 'sha256:361bdb3f16fa2f4e1585d2e4b14abe1effb8bd8329b39253b97b6e9ea4c963ab'}
   - {seq: 1, role: markers, filename: assets/KR6p0023_001.markers.yaml, hash: 'sha256:ee850a4f992650e5ed72153bcdefeff8db9350f7dad627c53fbffb3f840a02af'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6p0023_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 428-A 佛說阿彌陀經疏鈔擷敘
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0023_X_000-mulu-2
     span:
-    - front
+    - body
     - 373
     - 373
   label: 例言
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0023_X_000-mulu-3
     span:
-    - front
+    - body
     - 765
     - 765
   label: 目次
@@ -267,7 +267,7 @@ table_of_contents:
   label: 稱名自慰
   type: mulu
   level: 1
-hash: sha256:b96f8ac2992e3243ada64776debcb88a238c23895230ac85817c5c5ffc1728d0
+hash: sha256:66301b654cd5d39bed52998d2f0ff42aed7bdff891b47c58a3f07c31bc7ce981
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
